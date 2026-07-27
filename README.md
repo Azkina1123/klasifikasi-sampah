@@ -15,7 +15,7 @@
 </div>
 
 <p align="center">
-<a href=" https://drive.google.com/file/d/1LKdC1MUfBjpAbMIaB8YEBqNxv12VyEQM/view?usp=sharing" target="_blank" >Download Aplikasi</a>
+<a href=" https://drive.google.com/file/d/1LKdC1MUfBjpAbMIaB8YEBqNxv12VyEQM/view?usp=sharing" target="_blank" > Download Aplikasi </a>
 </p>
 
 <br>
