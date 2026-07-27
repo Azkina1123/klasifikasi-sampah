@@ -13,6 +13,10 @@
 | 2109106004 | Aziizah Oki Shofrina |
 </div>
 
+<p align="center">
+<a href=" https://drive.google.com/file/d/1LKdC1MUfBjpAbMIaB8YEBqNxv12VyEQM/view?usp=sharing" target="_blank" >Download Aplikasi</a>
+</p>
+
 <br>
 
 # Tampilan Aplikasi
