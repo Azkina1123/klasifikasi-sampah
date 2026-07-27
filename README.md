@@ -1,4 +1,5 @@
 <div align="center">
+<img src="assets/logo.png" height="64px"><br>
 <h1> Klasifikasi Sampah</h1>
 
 <p>Aplikasi Post.In merupakan sebuah aplikasi yang dibuat berdasarkan kebutuhan akan platform berbagi konten terkini yang efisien, inovatif, dan user-friendly. </p>
